@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #10142a; overflow: hidden; }
+  body { font-family: Georgia, 'Times New Roman', serif; }
+  #stage { display: block; width: 100vw; height: 100vh; cursor: grab; touch-action: none; }
+  #stage.dragging { cursor: grabbing; }
+  #hint {
+    position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%);
+    color: rgba(232, 230, 255, 0.55); font-size: 13px; letter-spacing: 0.04em;
+    pointer-events: none; white-space: nowrap; text-align: center;
+  }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="800"></canvas>
+<div id="hint">Drag a ring to turn it &middot; arrow keys turn the glowing ring &middot; 1&ndash;3 choose a ring</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
